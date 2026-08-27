@@ -1,0 +1,13 @@
+body{background-color: black;
+    color: aliceblue;
+
+   
+}
+
+body{
+img {
+    width: 300px; /* Largura em pixels */
+    height: auto;  /* Ajusta a altura automaticamente sem distorcer */
+}
+
+}
